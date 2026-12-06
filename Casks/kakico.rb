@@ -1,6 +1,6 @@
 cask "kakico" do
-  version "0.1.4"
-  sha256 "e09f32ba0eecf54cb37829d6246a8b32f40ec62842fd631072fac93621b7d7ef"
+  version "0.2.0"
+  sha256 "4d966d11a87fd7d09bb36ea53fdb71037176a66e38f49b85afc08a5a64c74d4b"
 
   url "https://github.com/tk3fftk/kakico/releases/download/v#{version}/Kakico-#{version}.zip"
   name "Kakico"
